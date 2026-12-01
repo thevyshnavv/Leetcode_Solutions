@@ -3,13 +3,23 @@
  * @return {boolean}
  */
 var judgeCircle = function(moves) {
-    let x=0
-    let y=0
-    for(let i=0; i<moves.length; i++){
-        if(moves[i]==="U")y++
-        if(moves[i]==="D")y--
-        if(moves[i]==="R")x++
-        if(moves[i]==="L")x--
+    let x = 0;
+    let y = 0;
+
+    for (let i = 0; i < moves.length; i++) {
+        if (moves[i] === 'U') {
+            y++;
+        }
+        else if (moves[i] === 'D') {
+            y--;
+        }
+        else if (moves[i] === 'L') {
+            x--;
+        }
+        else if (moves[i] === 'R') {
+            x++;
+        }
     }
-    return x===0&&y===0?true:false 
-}
+
+    return x === 0 && y === 0;
+};
